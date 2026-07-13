@@ -36,7 +36,7 @@ document.addEventListener("DOMContentLoaded", function () {
         }
 
         if (!email.includes("@") || !email.includes(".")) {
-            alert("Digite um e-mail válido.");
+            alert("Digite um email válido.");
             return;
         }
 
